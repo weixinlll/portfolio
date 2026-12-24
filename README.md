@@ -1,5 +1,7 @@
 # weixinlll · Selected Work
 
+![Selected Work](assets/portfolio-banner.png)
+
 AI 应用、Agent 工作流、ComfyUI、生成式角色与创意技术作品索引。
 
 ## AI applications & open source
